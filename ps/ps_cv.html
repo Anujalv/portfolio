@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Writing</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#aboutme">About Me</a></li>
+      <li><a href="ps_lectures.html">PS Chapters</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#EventGarlly">Event Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div id="cv-page" class="projects">
+    <div class="back-link">
+      <a href="ps_lectures.html" class="cta-tile" aria-label="Back to PS Chapters">
+        <span class="icon" aria-hidden="true">↩️</span>
+        <span class="label">Back to PS Chapters</span>
+      </a>
+    </div>
+
+    <h2 class="section-title">CV Writing</h2>
+    <p class="section-lead">Craft a professional, tailored CV that makes an excellent first impression.</p>
+    <div class="divider" aria-hidden="true"></div>
+    
+    <br><br>
+
+    <div class="projects-grid">
+      <div class="project-card prose">
+        <h3>What is a CV?</h3>
+        <p>
+          A curriculum vitae (CV) is a formal document that provides a detailed summary of an individual’s qualifications, experience, skills, and achievements. Its primary purpose is to showcase your suitability for a specific role, whether in employment, internships, or higher education. A strong CV highlights your strengths, helps you stand out to potential employers, and increases your chances of being shortlisted for an interview.
+        </p>
+
+        <h3>Making a Positive First Impression</h3>
+        <p>
+          Since a CV is often the first point of contact with recruiters, it must be professionally written, error-free, and easy to read. A well-structured CV with concise information and clear formatting not only leaves a positive first impression but also demonstrates professionalism and attention to detail.
+        </p>
+
+        <h3>Tailoring Your CV</h3>
+        <p>
+          Every job has unique requirements, and a generic CV may not adequately reflect your suitability. Tailoring your CV to match the job description is essential. Focus on highlighting the skills, experiences, and achievements most relevant to the role, such as technical expertise for an IT position or creativity for a marketing role. This customization shows genuine interest in the position and an understanding of the employer’s needs.
+        </p>
+
+        <h3>The Importance of Research</h3>
+        <p>
+          Researching the company and the advertised role allows you to align your CV with the employer’s expectations. Incorporating relevant keywords and showcasing skills that align with the job description also ensures your CV stands out, both to recruiters and to applicant tracking systems (ATS).
+        </p>
+
+        <h3>CV Structure and Formatting</h3>
+        <p>
+          Your CV should be clear, simple, and professional. Effective formatting enhances readability and makes key achievements stand out.
+        </p>
+        <p><strong>Key formatting guidelines include:</strong></p>
+        <ul>
+          <li>Use headings, bullet points, and consistent fonts.</li>
+          <li>Apply white space effectively to avoid clutter.</li>
+          <li>Keep it concise—ideally one to two pages, depending on experience.</li>
+          <li>Maintain consistent formatting throughout.</li>
+        </ul>
+
+        <h3>Essential CV Components</h3>
+        <ul>
+          <li><strong>Personal Information:</strong> Name, contact details, LinkedIn or other relevant links.</li>
+          <li><strong>Professional Profile/Summary:</strong> A brief statement of career objectives, strengths, and areas of expertise.</li>
+          <li><strong>Education:</strong> Academic background, qualifications, and relevant coursework.</li>
+          <li><strong>Work Experience:</strong> Jobs, internships, or projects with responsibilities and achievements.</li>
+          <li><strong>Skills:</strong> Technical, professional, and soft skills.</li>
+          <li><strong>Achievements & Awards:</strong> Scholarships, competitions, or professional recognition.</li>
+          <li><strong>Extracurricular Activities:</strong> Volunteering, clubs, leadership roles, or other relevant involvement.</li>
+          <li><strong>References:</strong> Available on request, or provided if specifically asked.</li>
+        </ul>
+
+        <h3>Avoiding Common Mistakes</h3>
+        <ul>
+          <li>Grammatical and spelling errors.</li>
+          <li>Including irrelevant or outdated information.</li>
+          <li>Making the document too lengthy or too short.</li>
+          <li>Formatting inconsistencies that affect readability.</li>
+        </ul>
+
+        <h3>CV Examples</h3>
+        <div class="image-grid-2x2">
+          <div class="img-slot">
+            <img src="images/cv1.jpg" alt="CV Example 1 - Professional Format">
+          </div>
+          <div class="img-slot">
+            <img src="images/cv2.png" alt="CV Example 2 - Creative Layout">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Script -->
+  <script>
+    // Mobile nav toggle
+    const nav = document.querySelector('.navbar');
+    const toggleBtn = document.querySelector('.nav-toggle');
+    const menuLinks = document.querySelectorAll('.navbar a');
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = nav.classList.toggle('open');
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    menuLinks.forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+
+</body>
+</html>
+
+

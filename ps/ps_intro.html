@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to Professional Skills</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#aboutme">About Me</a></li>
+      <li><a href="ps_lectures.html">PS Chapters</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#EventGarlly">Event Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div id="intro-page" class="projects">
+    <div class="back-link">
+      <a href="ps_lectures.html" class="cta-tile" aria-label="Back to PS Chapters">
+        <span class="icon" aria-hidden="true">↩️</span>
+        <span class="label">Back to PS Chapters</span>
+      </a>
+    </div>
+    <h2 class="section-title">Introduction to Professional Skills</h2>
+    <p class="section-lead">A concise overview of employability skills that drive long-term career success.</p>
+    <div class="divider" aria-hidden="true"></div>
+
+    <div class="projects-grid">
+      <div class="project-card prose">
+        <h3>Introduction to Professional Skills</h3>
+        <p>
+          Professional skills, often referred to as employability or soft skills, are non-technical yet highly transferable abilities that complement technical expertise and contribute significantly to workplace effectiveness. These skills are essential for career development as they enable individuals to perform successfully in diverse roles and adapt to different professional environments. Employers place a strong emphasis on professional skills due to their universal applicability across industries, making them a crucial component of long-term employability and career progression.
+        </p>
+        <p>
+          The key professional skills identified in this report are as follows:
+        </p>
+        <ul>
+          <li><strong>Communication:</strong> The capacity to convey ideas clearly, confidently, and appropriately through various modes of expression.</li>
+          <li><strong>Problem-Solving:</strong> The ability to assess challenges critically and develop effective and practical solutions.</li>
+          <li><strong>Teamwork:</strong> Collaborating productively with colleagues to achieve shared objectives.</li>
+          <li><strong>Adaptability:</strong> The capability to adjust efficiently to new situations, environments, and changes in the workplace.</li>
+          <li><strong>Time Management:</strong> Applying effective planning and prioritization to complete tasks within deadlines.</li>
+          <li><strong>Leadership:</strong> The ability to guide, inspire, and support others in order to accomplish goals.</li>
+        </ul>
+        <h3>Employment-Related Skills</h3>
+        <p>
+          Employment-related skills may be classified into distinct categories to better understand their application in professional settings:
+        </p>
+        <ul>
+          <li><strong>Soft Skills:</strong> Interpersonal and communication abilities that enhance collaboration, strengthen workplace relationships, and improve overall performance.</li>
+          <li><strong>Transferable Skills:</strong> Flexible abilities, such as problem-solving and adaptability, which can be applied across multiple roles, sectors, and industries.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Script -->
+  <script>
+    // Mobile nav toggle
+    const nav = document.querySelector('.navbar');
+    const toggleBtn = document.querySelector('.nav-toggle');
+    const menuLinks = document.querySelectorAll('.navbar a');
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = nav.classList.toggle('open');
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    menuLinks.forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+
+</body>
+</html>
+
+

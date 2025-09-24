@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#aboutme">About Me</a></li>
+      <li><a href="ps_lectures.html">PS Chapters</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#EventGarlly">Event Gallery</a></li>
+    </ul>
+  </nav>
+
+  <!-- PS Chapters Container -->
+  <div id="ps" class="projects">
+    <h2 class="section-title">PS Chapters</h2>
+
+    <div class="intro-section">
+      <div class="intro-card">
+        <h3>Introduction</h3>
+        <p>
+          This portfolio highlights the key abilities and knowledge I have developed through the Professional Skills module. It showcases my growth in areas such as teamwork, communication, career planning, time management, and problem-solving.
+        </p>
+      </div>
+    </div>
+
+    <div class="chapters-grid">
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 1</div>
+        <div class="chapter-title">Introduction to Professional Skills</div>
+        <a href="ps_intro.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 2</div>
+        <div class="chapter-title">CV Writing</div>
+        <a href="ps_cv.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 3</div>
+        <div class="chapter-title">Portfolio Management</div>
+        <a href="ps_portfolio.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 4</div>
+        <div class="chapter-title">ARCSCU (Keynote speeches assignment)</div>
+        <a href="ps_arcscu.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 5</div>
+        <div class="chapter-title">Research Writing</div>
+        <a href="ps_research.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 6</div>
+        <div class="chapter-title">Food Festival</div>
+        <a href="ps_food.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 7</div>
+        <div class="chapter-title">Email Writing</div>
+        <a href="ps_email.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 8</div>
+        <div class="chapter-title">Emotional Intelligence</div>
+        <a href="ps_emotional.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 9</div>
+        <div class="chapter-title">Negotiation Skills</div>
+        <a href="ps_negotiation.html" class="chapter-link"></a>
+      </div>
+
+      <div class="chapter-card">
+        <div class="chapter-number">Chapter 10</div>
+        <div class="chapter-title">Discussion food festival</div>
+        <a href="ps_discussion.html" class="chapter-link"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Script -->
+  <script>
+    // Mobile nav toggle
+    const nav = document.querySelector('.navbar');
+    const toggleBtn = document.querySelector('.nav-toggle');
+    const menuLinks = document.querySelectorAll('.navbar a');
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = nav.classList.toggle('open');
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    menuLinks.forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+
+</body>
+</html>
